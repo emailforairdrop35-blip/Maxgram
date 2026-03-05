@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nick": "Durov",
+      "password": "123",
+      "userId": "durov-49",
+      "displayName": "Durov",
+      "avatar": ""
+    },
+    {
+      "id": 2,
+      "nick": "Sergey",
+      "password": "123",
+      "userId": "ser",
+      "displayName": "Sergey",
+      "avatar": "data:image/png;base64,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"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "s_qcgpg288v4lmmdyo2bo",
+      "userId": 1
+    },
+    {
+      "token": "s_yzaq3f1qzmmmdyoe57",
+      "userId": 2
+    }
+  ],
+  "messages": [],
+  "channels": [
+    {
+      "id": "ch_1772745117387",
+      "ownerId": "durov-49",
+      "admins": [],
+      "subscribers": [
+        "durov-49"
+      ],
+      "name": "rr",
+      "avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAFXElEQVR4Aeya22tcRRzHv3vJZpNssjHpPTE2ktoUvNZSxRsY8e6DIgV9FKyCoOJfIPog6otQUNRHXwoR7YMPVq0XWqs+FGur1thqGmHbJKbbNJcmm0t3O7+FwqY7OyQDc87vTH5lJz1nfjuX8/kwZ+bM2fju/n9LkvgwiEP+sSIgQljpAESICGFGgFl3ZISIEGYEmHVHRogIYUaAWXdkhKwKIcwuMkrdkRHCzJYIESHMCDDrjowQEcKMALPuyAgRIcwIMOuOjBARwowAs+5EaYQwQ+emOyLEDVfrWkWINTo3BUWIG67WtYoQa3RuCooQN1ytaxUh1ujcFBQhbrha1ypCrNG5KShC3HC1rlWEWKNzU1CEuOFqXasIsUbnpqAIccPVulZ2Qu68LoM9T23Gx7uut04fPN1druOdJ7rw2n0b8eANWaST7C5VKy0avdR2vXZmMh4rC7imIYlt6xuw65Z2vP14F568sa12ISYRL4Xo2Dam4niktxXP7VyrC7PJWzVCiLgaONjRmWE9UlaVEJJSl4jhrs0Z9K5roFN2KVJCfjw9hRc+HTSm17/Kof+3PHIT8yjVwJ1NJ3F7Z1ONaLjZkRKyHFTDk/M4cGoC7353FgOjs1opsRjQ3Va/nOpsv2NdzjshV0gUFos4PDSF2fnilawl/zenE9iyJr0kj8OJt0II7vGzM5icu0SHVSmViKNFSakKhJzhtRAaJaWSfiahFVeC/oQs4OrmvRaSTsYRi6kJ4+qrVudz6pY2WdCPHhUO7RMPreUAGr55UyNa6hPalgqLJQydn9PGwsz0VsjGlhToyZye0HWAR6cWUFCjRBcLM88rISRhZ1emvHf16r0b0JFNadnOLBRxfPiiNhZ2ZqSE3NPdbNwBfuPhTjx/x7ry7m5bYxK62YOm+FNjBRwanAqbvbb9SAnRXsEKMkkGzRuf/35+BaWC/eqqEVJUy98/R2bw4U+joKf5YDEvvzWjkOVXw/ebtLz9S22hfPTz/9hzaATjs4t8O6t65q0QWkHtH7iAl/cN4b2Dwzh6huckrhws+URKSOVu71vfnkH/sTxyF/S7uvRQ+NDW1vIrXFp9LblqxieRElLJkSbnAycn8OY3OfzwzyQWLtGUXfkNgHZGetUr3N1q5RUVKZEVUol+79FzOJKbRrHaSXnp29GawjO3tpffs1eW43jshRACu/fXPE6OzdJhVYqpnK3qDeGz29vVEe+PN0JoEv/674maqyi6fW3vyKBvS5a1EW+EEOU/1HPG9zXmE4rXJ2Po62kB5/kkTh31KdFS95h6MaWZTsqXubapDo9tay0fc/zjnRCC/MWJcYxNL9BhVaLXIzdtaMTdal+sKsggIwQh7q+atkbomUW3FKbWaUv+gZ4s1jfX0Smr5KUQIky3rhNqy6TWrWuT2prvU1Lou5ySt0II8pcD48hf1O9d0aprx7VNuK2D1++zvBYymJ/DwUH9UzwJa1avd+9Xqy7aZqFzDslrIQR4v9pgNN26etak8SijVRc7Ib/8N41X1A6t7iejnxwZI8YrTu8fHsGLNX6C+tJnp7GP0QsrdkJWTNuzAiKEmVARIkKYEWDWHW9GCDOu1t0RIdbo3BQUIW64WtcqQqzRuSkoQtxwta5VhFijc1NQhLjhal2rCLFG56agCHHD1bpWEWKNzk1BEWLkGnxQhATP3NiiCDHiCT4oQoJnbmxRhBjxBB8UIcEzN7YoQox4gg+KkOCZG1sUIUY8wQdFSPDMjS2KECMeN0FTrSLERCeEmAgJAbqpSRFiohNCTISEAN3UpAgx0QkhJkJCgG5qUoSY6IQQEyEhQDc1eRkAAP//OyF5PQAAAAZJREFUAwA6cmOzYjkVxwAAAABJRU5ErkJggg==",
+      "createdAt": 1772745117387
+    }
+  ],
+  "posts": []
+}

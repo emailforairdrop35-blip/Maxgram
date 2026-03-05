@@ -1,0 +1,8 @@
+{
+  "name": "lan-messenger-telegram-final",
+  "version": "6.0.0",
+  "description": "Telegram-style messenger with channel subscriptions",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.14.2" }
+}
